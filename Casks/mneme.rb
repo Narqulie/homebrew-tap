@@ -12,11 +12,4 @@ cask "mneme" do
   app "Mneme.app"
 
   zap trash: "~/Library/Application Support/Mneme"
-
-  caveats <<~EOS
-    Mneme is not notarized yet, so macOS blocks the first launch.
-    Allow it once with either:
-      xattr -dr com.apple.quarantine #{appdir}/Mneme.app
-    or System Settings > Privacy & Security > Open Anyway.
-  EOS
 end
