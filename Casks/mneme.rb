@@ -7,6 +7,7 @@ cask "mneme" do
   desc "Game library for native games, ROMs and games streamed from Sunshine"
   homepage "https://github.com/Narqulie/mneme"
 
+  depends_on arch: :arm64
   depends_on macos: :tahoe
 
   app "Mneme.app"
