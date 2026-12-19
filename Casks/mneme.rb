@@ -1,6 +1,6 @@
 cask "mneme" do
-  version "0.8.0"
-  sha256 "5b5e0b6ee3a683e8394459ddf83591a9e2cc823cc6c7bb07216177ba3abdee57"
+  version "0.8.1"
+  sha256 "fc65346492450ef71601bee204bd8879bdcdd5c31cf666d339f184c36c859c7e"
 
   url "https://github.com/Narqulie/mneme/releases/download/v#{version}/Mneme-#{version}.zip"
   name "Mneme"
