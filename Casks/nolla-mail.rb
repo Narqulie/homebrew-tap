@@ -1,6 +1,6 @@
 cask "nolla-mail" do
-  version "0.2.0"
-  sha256 "547d5442a2d0fdb9f8515a9baa273fc614c1f78a80cc78647b887f82094da24c"
+  version "0.3.0"
+  sha256 "e5061991f7192e1655ebb60e52b9064f44e93d76501592ef41908628151a16cd"
 
   url "https://github.com/Narqulie/nolla-mail/releases/download/v#{version}/Nolla-#{version}.zip"
   name "Nolla"
